@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+
+
+body{
+        width: 150px;
+        height: 150px;
+        border-radius: 30px;
+        background-color: crimson;
+        text-align: center;
+        color: white;
+        padding: 20px;
+        outline: none;
+        border: none;
+        display: flex;
+        flex-direction: column; 
+
+}
+.jokes{
+    font-size: 10px;
+}
